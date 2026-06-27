@@ -1,0 +1,13 @@
+bin/
+obj/
+.vs/
+publish/
+*.zip
+*.exe
+*.dll
+*.pdb
+*.user
+*.suo
+*.cache
+*.log
+
